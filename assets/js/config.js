@@ -39,10 +39,11 @@ window.NK_CONFIG = {
   priceMode: 'onRequest',
 
   // Formulář: URL endpointu, který přijme POST s JSON (Web3Forms, Formspree, vlastní API) a zprávu doručí e-mailem.
-  // Web3Forms: 'https://api.web3forms.com/submit/<access key>' – klíč je veřejný údaj, do webu patří.
+  // Web3Forms: adresa 'https://api.web3forms.com/submit' a klíč v poli access_key ve formExtra níže
+  // (klíč je veřejný údaj, do webu patří; varianta s klíčem přímo v adrese vracela chybu 500).
   // Když je prázdné, ale je vyplněn company.email, formulář otevře e-mailového klienta (mailto:)
   // s předvyplněnou zprávou – návštěvník ji musí sám odeslat.
-  formEndpoint: '',
-  // Pole přidaná ke každé zprávě (podle služby), např. jméno odesílatele v doručeném e-mailu.
-  formExtra: { from_name: 'Web nicoandkai.com' },
+  formEndpoint: 'https://api.web3forms.com/submit',
+  // Pole přidaná ke každé zprávě (podle služby): klíč formuláře a jméno odesílatele v doručeném e-mailu.
+  formExtra: { access_key: '1eee568a-c1b8-42b1-ab61-d0d2dcaaac88', from_name: 'Web nicoandkai.com' },
 };

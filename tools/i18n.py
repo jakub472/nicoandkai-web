@@ -629,13 +629,14 @@ LEGAL = {
             <li>Prodávajícímu daného projektu (viz bod 1), aby mohl s&nbsp;vámi jednat o&nbsp;rezervaci.</li>
             <li>U&nbsp;Apartmánů Vysoké realitní kanceláři Svoboda &amp; Williams, která zajišťuje prodej posledních jednotek.</li>
             <li>Poskytovateli hostingu webu (GitHub, Inc., USA – provozní záznamy serveru; předání je zajištěno standardními smluvními doložkami EU) a&nbsp;poskytovateli e-mailové služby.</li>
+            <li>Službě Web3Forms (provozovatel Web3Creative, Indie), která nám zprávy z&nbsp;formuláře doručuje e-mailem a&nbsp;uchovává je nejdéle 3&nbsp;roky. Při odeslání formuláře zpracovává také IP adresu kvůli ochraně proti spamu. Údaje zpracovává na infrastruktuře Amazon Web Services; předání mimo EU je zajištěno standardními smluvními doložkami.</li>
           </ul>
           <p>Údaje nikomu neprodáváme ani nepředáváme pro marketing třetích stran.</p>
           <h2>6. Vaše práva</h2>
           <p>Máte právo na přístup ke svým údajům, jejich opravu nebo výmaz, omezení zpracování, přenositelnost, právo vznést námitku a&nbsp;právo kdykoli odvolat souhlas (odvoláním není dotčena zákonnost zpracování před odvoláním). Stačí nám napsat. Pokud se domníváte, že údaje zpracováváme v&nbsp;rozporu s&nbsp;právem, můžete podat stížnost u&nbsp;Úřadu pro ochranu osobních údajů, Pplk. Sochora 27, 170&nbsp;00 Praha 7, <a href="https://uoou.gov.cz" rel="noopener" target="_blank">uoou.gov.cz</a>.</p>
           <h2>7. Změny těchto zásad</h2>
           <p>Zásady můžeme upravit, například při změně hostingu nebo nástrojů. Aktuální znění je vždy na této stránce.</p>
-          <p class="legal__date">Účinnost od 21. 11. 2026.</p>""",
+          <p class="legal__date">Účinnost od 7. 12. 2026.</p>""",
 ),
 "en": dict(
     title="Privacy policy | Nico &amp; Kai Development", desc="Personal data processing policy of the Nico & Kai Development website.",
@@ -665,13 +666,14 @@ LEGAL = {
             <li>The seller of the given project (see point 1), so that it can negotiate the reservation with you.</li>
             <li>For Apartmány Vysoké, the estate agency Svoboda &amp; Williams, which sells the last units.</li>
             <li>The website hosting provider (GitHub, Inc., USA – server logs; the transfer is covered by EU standard contractual clauses) and the e-mail service provider.</li>
+            <li>The Web3Forms service (operated by Web3Creative, India), which delivers form messages to us by e-mail and stores them for no longer than 3&nbsp;years. When the form is submitted it also processes the IP address for spam protection. Data is processed on Amazon Web Services infrastructure; transfers outside the EU are covered by standard contractual clauses.</li>
           </ul>
           <p>We never sell data or pass it on for third-party marketing.</p>
           <h2>6. Your rights</h2>
           <p>You have the right to access your data, to have it rectified or erased, to restrict processing, to data portability, to object, and to withdraw consent at any time (withdrawal does not affect the lawfulness of processing before withdrawal). Just write to us. If you believe we process your data unlawfully, you may lodge a complaint with the Czech Office for Personal Data Protection, Pplk. Sochora 27, 170&nbsp;00 Prague 7, <a href="https://uoou.gov.cz" rel="noopener" target="_blank">uoou.gov.cz</a>.</p>
           <h2>7. Changes to this policy</h2>
           <p>We may update this policy, for example when hosting or tools change. The current version is always on this page.</p>
-          <p class="legal__date">Effective from 21 November 2026.</p>""",
+          <p class="legal__date">Effective from 7 December 2026.</p>""",
 ),
 "de": dict(
     title="Datenschutz | Nico &amp; Kai Development", desc="Grundsätze der Verarbeitung personenbezogener Daten auf der Website von Nico & Kai Development.",
@@ -701,13 +703,14 @@ LEGAL = {
             <li>An den Verkäufer des jeweiligen Projekts (siehe Punkt 1), damit er mit Ihnen über die Reservierung verhandeln kann.</li>
             <li>Bei den Apartmány Vysoké an das Maklerbüro Svoboda &amp; Williams, das die letzten Einheiten verkauft.</li>
             <li>An den Hosting-Anbieter der Website (GitHub, Inc., USA – Server-Logs; die Übermittlung ist durch EU-Standardvertragsklauseln abgesichert) und an den E-Mail-Dienstleister.</li>
+            <li>An den Dienst Web3Forms (Betreiber Web3Creative, Indien), der uns die Formularnachrichten per E-Mail zustellt und sie höchstens 3&nbsp;Jahre speichert. Beim Absenden des Formulars verarbeitet er zum Schutz vor Spam auch die IP-Adresse. Die Daten werden auf der Infrastruktur von Amazon Web Services verarbeitet; Übermittlungen außerhalb der EU sind durch Standardvertragsklauseln abgesichert.</li>
           </ul>
           <p>Wir verkaufen keine Daten und geben sie nicht für Marketing Dritter weiter.</p>
           <h2>6. Ihre Rechte</h2>
           <p>Sie haben das Recht auf Auskunft, Berichtigung oder Löschung Ihrer Daten, auf Einschränkung der Verarbeitung, auf Datenübertragbarkeit, auf Widerspruch sowie das Recht, die Einwilligung jederzeit zu widerrufen (der Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung). Schreiben Sie uns einfach. Wenn Sie der Ansicht sind, dass wir Ihre Daten rechtswidrig verarbeiten, können Sie sich bei der tschechischen Datenschutzbehörde beschweren: Úřad pro ochranu osobních údajů, Pplk. Sochora 27, 170&nbsp;00 Prag 7, <a href="https://uoou.gov.cz" rel="noopener" target="_blank">uoou.gov.cz</a>.</p>
           <h2>7. Änderungen dieser Erklärung</h2>
           <p>Wir können diese Erklärung anpassen, etwa bei einem Wechsel des Hostings oder der Tools. Die aktuelle Fassung finden Sie stets auf dieser Seite.</p>
-          <p class="legal__date">Gültig ab 21. 11. 2026.</p>""",
+          <p class="legal__date">Gültig ab 7. 12. 2026.</p>""",
 ),
 }
 
