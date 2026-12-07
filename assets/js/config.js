@@ -6,7 +6,7 @@ window.NK_CONFIG = {
     ico: '',
     dic: '',
     address: '',     // sídlo / kontaktní adresa
-    email: '',       // veřejný kontaktní e-mail
+    email: '',       // veřejný kontaktní e-mail (zobrazí se v patičce a v zásadách GDPR)
     phone: '',
   },
 
@@ -38,7 +38,11 @@ window.NK_CONFIG = {
   // Ceny se zadávají v assets/data/ke-schodum.js (price). Když je price null, zobrazí se "Cena na vyžádání".
   priceMode: 'onRequest',
 
-  // Formulář: URL endpointu, který přijme POST (např. Formspree, Basin, vlastní API).
-  // Když je prázdné, ale je vyplněn company.email, formulář otevře e-mailového klienta (mailto:).
+  // Formulář: URL endpointu, který přijme POST s JSON (Web3Forms, Formspree, vlastní API) a zprávu doručí e-mailem.
+  // Web3Forms: 'https://api.web3forms.com/submit/<access key>' – klíč je veřejný údaj, do webu patří.
+  // Když je prázdné, ale je vyplněn company.email, formulář otevře e-mailového klienta (mailto:)
+  // s předvyplněnou zprávou – návštěvník ji musí sám odeslat.
   formEndpoint: '',
+  // Pole přidaná ke každé zprávě (podle služby), např. jméno odesílatele v doručeném e-mailu.
+  formExtra: { from_name: 'Web nicoandkai.com' },
 };

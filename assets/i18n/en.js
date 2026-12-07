@@ -69,7 +69,7 @@ window.NK_DICT = {
   'Pro odeslání potvrďte prosím souhlas.': 'Please confirm your consent before sending.',
   'Děkujeme, vaše žádost byla odeslána. Brzy se vám ozveme.': 'Thank you, your request has been sent. We will be in touch soon.',
   'Odeslání se nezdařilo. Zkuste to prosím znovu.': 'Sending failed. Please try again.',
-  'Otevíráme váš e-mailový program…': 'Opening your e-mail client…', 'Formulář zatím není napojen na příjem zpráv.': 'The form is not connected yet.',
+  'Otevíráme váš e-mailový program…': 'Opening your e-mail client…', 'Pokud se neotevře, napište nám na {email}.': 'If it does not open, write to us at {email}.', 'Formulář zatím není napojen na příjem zpráv.': 'The form is not connected yet.',
   'Projekt:': 'Project:', 'Byt:': 'Apartment:', 'Zájem o garážové stání: ano': 'Interested in a garage space: yes', 'Zájem o sklep: ano': 'Interested in a cellar: yes',
   'Jméno:': 'Name:', 'E-mail:': 'E-mail:', 'Telefon:': 'Phone:', 'Zájem: {project}': 'Enquiry: {project}', ' – byt ': ' – apartment ',
 };

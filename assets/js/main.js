@@ -179,10 +179,16 @@
       if (cfg.formEndpoint) {
         btn.disabled = true;
         try {
+          // Zpráva pro nás: předmět česky bez ohledu na jazyk stránky, zaškrtávátka jako ano/ne.
+          const payload = { subject: `Poptávka z webu: ${project}${data.unit ? ' – byt ' + data.unit : ''}`, ...(cfg.formExtra || {}) };
+          Object.entries(data).forEach(([k, v]) => { payload[k] = v === true || v === 'on' ? 'ano' : v === false ? 'ne' : v; });
+          payload.language = document.documentElement.lang || 'cs';
           const res = await fetch(cfg.formEndpoint, {
-            method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data),
+            method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload),
           });
           if (!res.ok) throw new Error(String(res.status));
+          const out = await res.json().catch(() => null);
+          if (out && (out.success === false || out.success === 'false')) throw new Error('rejected');
           form.reset();
           $$('.is-invalid', form).forEach((n) => n.classList.remove('is-invalid'));
           status.textContent = tr('Děkujeme, vaše žádost byla odeslána. Brzy se vám ozveme.');
@@ -200,7 +206,7 @@
           `${tr('Jméno:')} ${data.name}`, `${tr('E-mail:')} ${data.email}`, `${tr('Telefon:')} ${data.phone || '-'}`, '', data.message || '',
         ].filter((l) => l !== null);
         location.href = `mailto:${cfg.company.email}?subject=${encodeURIComponent(`${tpl('Zájem: {project}', { project })}${data.unit ? tr(' – byt ') + data.unit : ''}`)}&body=${encodeURIComponent(lines.join('\n'))}`;
-        status.textContent = tr('Otevíráme váš e-mailový program…');
+        status.textContent = `${tr('Otevíráme váš e-mailový program…')} ${tpl('Pokud se neotevře, napište nám na {email}.', { email: cfg.company.email })}`;
       } else {
         // Formulář ještě není napojený (viz assets/js/config.js).
         status.textContent = tr('Formulář zatím není napojen na příjem zpráv.');

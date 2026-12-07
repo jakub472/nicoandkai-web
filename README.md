@@ -91,7 +91,8 @@ Zóny bytů na fasádě (`facade.zones`) jsou v pixelech vizualizace 2528 × 169
    Smlouvu a způsob úschovy zálohy ověřte s právníkem.
 5. **Apartmány Vysoké:** A2 a B1 bez dispozice/plochy; kontakt na Janu Kocianovou (Svoboda & Williams) doplňte v `config.js`.
 6. **Rezidence Vlnitá:** doplnit lokalitu, rok, počet bytů a profesionální fotky (`assets/data/vlnita.js`, `assets/img/vlnita/`).
-7. **Formulář** nic neodesílá, dokud nenastavíte `formEndpoint` (Formspree apod.) nebo `company.email` v `config.js`.
+7. **Formulář** nic neodesílá, dokud v `config.js` nenastavíte `formEndpoint` (Web3Forms, Formspree apod. – zpráva pak
+   přijde rovnou e-mailem). Bez něj, ale s vyplněným `company.email`, otevře návštěvníkovi jeho e-mailový program.
 8. **Údaje společnosti** (název, IČO, sídlo, e-mail, telefon) v `config.js` – zobrazí se v patičce i v zásadách GDPR.
 9. Logo JA Architekti je vektor z projektové dokumentace; před spuštěním si vyžádejte jejich souhlas s užitím.
 
